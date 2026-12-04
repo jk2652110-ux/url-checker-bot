@@ -1,0 +1,1 @@
+pyTelegramBotAPI>=21.0
